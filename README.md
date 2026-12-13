@@ -13,7 +13,7 @@ npm run report      # opens the HTML report
 ```
 
 Also: `npm run test:ui`, `npm run test:api`, `npm run test:headed`, `npm run typecheck`.
-The report from my last run is committed in [`report/`](report/) (open `report/index.html`, or `npm run report`).
+Each run writes an HTML report (with screenshot evidence of the booking flow) and a JUnit file to `report/`, which is git-ignored. Evidence of a run: every push runs the suite on GitHub Actions and attaches the HTML report as the `playwright-report` artifact (Actions tab → latest run → Artifacts).
 
 ## What I automated and why
 

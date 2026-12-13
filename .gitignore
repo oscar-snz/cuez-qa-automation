@@ -1,4 +1,12 @@
+# Dependencies
 node_modules/
+
+# Playwright output from local runs (regenerated on every run)
+report/
 test-results/
+playwright-report/
+blob-report/
 playwright/.cache/
+
+# Local environment overrides
 .env
