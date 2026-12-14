@@ -1,8 +1,7 @@
 # Dependencies
 node_modules/
 
-# Playwright output from local runs (regenerated on every run)
-report/
+# Playwright working files (report/ is committed as evidence of a run)
 test-results/
 playwright-report/
 blob-report/

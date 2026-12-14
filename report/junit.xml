@@ -1,0 +1,88 @@
+<testsuites id="" name="" tests="10" failures="0" skipped="0" errors="0" time="17.626047000000003">
+<testsuite name="api\booking-api.spec.ts" timestamp="2026-12-14T19:39:42.045Z" hostname="api" tests="4" failures="0" skipped="0" time="3.644" errors="0">
+<testcase name="Booking API: date rules › a valid booking is created (201) and stored once for the room" classname="api\booking-api.spec.ts" time="1.064">
+</testcase>
+<testcase name="Booking API: date rules › a stay that overlaps an existing booking is refused with 409 (no double booking)" classname="api\booking-api.spec.ts" time="1.124">
+</testcase>
+<testcase name="Booking API: date rules › Known defects (expected to fail until fixed) › check-out before check-in is refused as a validation error (400)" classname="api\booking-api.spec.ts" time="0.746">
+<properties>
+<property name="fail" value="Known defect: returns 409 Conflict with an empty body instead of 400 with a message. Room has no other bookings, so 409 is misleading.">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-api-Booking-API-da-682af--as-a-validation-error-400--api\error-context.md]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking API: date rules › Known defects (expected to fail until fixed) › a stay entirely in the past is refused" classname="api\booking-api.spec.ts" time="0.71">
+<properties>
+<property name="fail" value="Known defect: a booking for 2020 dates is accepted with 201 and stored.">
+</property>
+</properties>
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-api-Booking-API-da-48c0e-rely-in-the-past-is-refused-api\error-context.md]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="ui\booking-form-validation.spec.ts" timestamp="2026-12-14T19:39:42.045Z" hostname="chromium" tests="5" failures="0" skipped="0" time="17.732" errors="0">
+<testcase name="Booking form validation › an empty form is rejected with one message per rule and no booking is created" classname="ui\booking-form-validation.spec.ts" time="3.15">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-a30cd-e-and-no-booking-is-created-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-a30cd-e-and-no-booking-is-created-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking form validation › rejects an e-mail without @ and domain" classname="ui\booking-form-validation.spec.ts" time="3.099">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-a877b-n-e-mail-without-and-domain-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-a877b-n-e-mail-without-and-domain-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking form validation › rejects a phone one digit too short (10)" classname="ui\booking-form-validation.spec.ts" time="3.882">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-687a6-one-one-digit-too-short-10--chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-687a6-one-one-digit-too-short-10--chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking form validation › rejects a first name one character too short (2)" classname="ui\booking-form-validation.spec.ts" time="3.421">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-a6026--one-character-too-short-2--chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-a6026--one-character-too-short-2--chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+<testcase name="Booking form validation › rejects a last name one character too long (31)" classname="ui\booking-form-validation.spec.ts" time="4.18">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-1e6c2--one-character-too-long-31--chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\booking-form-validation-Bo-1e6c2--one-character-too-long-31--chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+<testsuite name="ui\guest-booking.spec.ts" timestamp="2026-12-14T19:39:42.045Z" hostname="chromium" tests="1" failures="0" skipped="0" time="6.843" errors="0">
+<testcase name="Guest booking reaches the admin area › a guest books a room and the admin sees the same guest and dates @e2e" classname="ui\guest-booking.spec.ts" time="6.843">
+<system-out>
+<![CDATA[
+[[ATTACHMENT|..\test-results\guest-booking-Guest-bookin-a849e-he-same-guest-and-dates-e2e-chromium\test-finished-1.png]]
+
+[[ATTACHMENT|..\test-results\guest-booking-Guest-bookin-a849e-he-same-guest-and-dates-e2e-chromium\video.webm]]
+]]>
+</system-out>
+</testcase>
+</testsuite>
+</testsuites>

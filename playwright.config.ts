@@ -28,9 +28,11 @@ export default defineConfig({
     baseURL: env.baseURL,
     actionTimeout: 15_000,
     navigationTimeout: 30_000,
+    // Video and a final screenshot for every UI test, so report/ doubles as evidence of a run.
+    // Traces are only kept for failures, to keep the report small.
     trace: 'retain-on-failure',
-    screenshot: 'only-on-failure',
-    video: 'retain-on-failure',
+    screenshot: 'on',
+    video: 'on',
   },
 
   projects: [

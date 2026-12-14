@@ -13,7 +13,8 @@ npm run report      # opens the HTML report
 ```
 
 Also: `npm run test:ui`, `npm run test:api`, `npm run test:headed`, `npm run typecheck`.
-Each run writes an HTML report (with screenshot evidence of the booking flow) and a JUnit file to `report/`, which is git-ignored. Evidence of a run: every push runs the suite on GitHub Actions and attaches the HTML report as the `playwright-report` artifact (Actions tab → latest run → Artifacts).
+
+**Evidence of a run:** [`report/`](report/) is committed. It holds the HTML report of the last full run (`npm run report` to open it), with a video and a screenshot of every UI test, plus `report/junit.xml`. Each run overwrites it. Every push also runs the suite on GitHub Actions and attaches the same report as the `playwright-report` artifact.
 
 ## What I automated and why
 
@@ -50,7 +51,7 @@ These tests state the expected behaviour and are expected to fail until the bug 
 
 ## CI
 
-`.github/workflows/playwright.yml` runs a type check and the tests on every push and pull request, and uploads the HTML report as an artifact.
+`.github/workflows/playwright.yml` runs a type check and the tests on every push to `main` and every pull request, and uploads the HTML report as an artifact (kept 14 days).
 
 ## With more time
 
